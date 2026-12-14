@@ -40,7 +40,7 @@ resource "compute-type-layout" "kubernetes-36-ubuntu-24_04-nutanix-prism-amd64-s
   ]
   optionalPackages = [
     "kubernetes-envoy-gateway-1-8-controller-package",
-    "kubernetes-rook-1-20-7-with-autoscaler-package",
+    "kubernetes-rook-1-20-7-package-with-autoscaler",
     "kubernetes-fluentbit-5-1-package"
   ]
 }
@@ -88,7 +88,7 @@ resource "compute-type-layout" "kubernetes-35-ubuntu-24_04-nutanix-prism-amd64-s
   ]
   optionalPackages = [
     "kubernetes-envoy-gateway-1-8-controller-package",
-    "kubernetes-rook-1-20-7-with-autoscaler-package",
+    "kubernetes-rook-1-20-7-package-with-autoscaler",
     "kubernetes-fluentbit-5-1-package"
   ]
 }
@@ -136,7 +136,7 @@ resource "compute-type-layout" "kubernetes-34-ubuntu-24_04-nutanix-prism-amd64-s
   ]
   optionalPackages = [
     "kubernetes-envoy-gateway-1-8-controller-package",
-    "kubernetes-rook-1-20-7-with-autoscaler-package",
+    "kubernetes-rook-1-20-7-package-with-autoscaler",
     "kubernetes-fluentbit-5-1-package"
   ]
 }
